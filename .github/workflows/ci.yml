@@ -15,7 +15,7 @@ permissions:
 jobs:
   python-quality-gates:
     name: Python Quality Gates
-    uses: pnwairfire/airfire-cicd/.github/workflows/reusable-python.yml@v1
+    uses: pnwairfire/airfire-cicd/.github/workflows/reusable-python.yml@v1.7.0
     with:
       python-version: "3.12"
       run-ruff: true
